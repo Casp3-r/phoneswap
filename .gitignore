@@ -1,0 +1,15 @@
+# Repo-root .gitignore
+myenv/
+myproject/.env
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+.vscode/
+*.log
+*.pot
+*.py[cod]
+*.swp
+.DS_Store
+staticfiles/
+env/

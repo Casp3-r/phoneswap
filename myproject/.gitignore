@@ -1,0 +1,28 @@
+<<<<<<< HEAD
+=======
+# Repo-root .gitignore
+myenv/
+myproject/.env
+>>>>>>> 2c7394b4e2662ea83abf2d53077a189aef2e0fdb
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+<<<<<<< HEAD
+myenv/
+venv/
+.env
+=======
+>>>>>>> 2c7394b4e2662ea83abf2d53077a189aef2e0fdb
+.vscode/
+*.log
+*.pot
+*.py[cod]
+*.swp
+.DS_Store
+staticfiles/
+<<<<<<< HEAD
+env/
+=======
+env/
+>>>>>>> 2c7394b4e2662ea83abf2d53077a189aef2e0fdb
